@@ -21,8 +21,8 @@
 5. policy관련 이슈는 **HelloPython Slack 채널**에서 논의한다. (GitHub의 Discussion 사용 안함)
 
 6. Pull Request format:
-   `helloPython N기 - intraId`,
-   ex. helloPython N기 - mtak
+   `helloAlgorithms N기 - intraId`,
+   ex. helloAlgorithms N기 - mtak
 
 7. branch는 local에서 스스로 만들어 remote 에 push 한다. 
    `git push -u origin intraId`
