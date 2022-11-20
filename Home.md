@@ -74,8 +74,8 @@
 
 1. **helloPython repository**를 clone 한다.
 
-2. `git reset 36bc5d3b11452a31c1c96ef5977e98a47ba7a48f --hard; git checkout -b intraID`
-를 한다.
+2. `git checkout -b intraID`
+를 한다. 
 
 3. 위의 **Policy**에 따라 문제를 푼 후 commit 및 
 `git push origin intraId`
@@ -90,4 +90,8 @@
 6. `helloPython N기 - intraId` 제목으로 만든다.
 
 7. `Merge pull request`는 2주 후 일요일에 진행한다.
+
+8. `git config --local core.precomposeunicode false`
+`git config --global core.quotepath false`
+
 
