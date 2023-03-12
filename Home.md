@@ -30,32 +30,24 @@
 8. branch name은 본인의 intraId로 한다. 
 
 9. file structure format
-   `StepByStep> 문제 카테고리 제목 > intraId > 문제번호.py`
+   `boj > intraId > 문제번호.py`
 
-   `CodePlus> 문제 카테고리 제목> intraId> 문제번호.py`
+   `programmers > intraId> 문제번호.py`
 
-10. 문제 카테고리 제목 규칙
-
-    * empty space는 제거한다.
-
-    * 한글 | 영어 | 숫자 가 아닌 기호는 "_"(언더바:ASCII 95)로 통일한다.
-
-      ex. `401-다이나믹 프로그래밍1(연습)` -> `401_다이나믹프로그래밍1_연습_`
-
-![image](https://user-images.githubusercontent.com/48946398/164959648-a1becfe0-ee60-41ae-a90c-d6463bb026ee.png)
+   `leet > intraId > 문제번호.py`
 
     WARNING: 파일의 이름은 number로 통일한다.
 
-11. 2주 단위로 일요일 오전 11시 30분에 회의를 진행한다.
+10. 2주 단위로 일요일 오전 11시 30분에 회의를 진행한다.
 
     이 때 vacation 여부를 결정하고 policy를 논의한다.
 
     회의가 끝난 후 PR을 merge한다.
 
     회의에 불참시 slack helloPython에 알린다.
-12. 회의 진행은 지난 회의에 지각자들 중 가장 늦게 들어오거나 무단 불참자가 한다. 아무도 없을 경우 mtak이 한다.
+11. 회의 진행은 지난 회의에 지각자들 중 가장 늦게 들어오거나 무단 불참자가 한다. 아무도 없을 경우 mtak이 한다.
 
-13. 커밋 집계 기간은 일요일 회의 직후부터 다음 회의 직전까지이다.
+12. 커밋 집계 기간은 일요일 회의 직후부터 다음 회의 직전까지이다.
 ***
 
 ## 주 1회 라이브 코딩
